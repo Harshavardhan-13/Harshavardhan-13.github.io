@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expertise | Harshavardhan Sai Mutyala</title>
+<meta name="description" content="AI, machine learning and data skills of Harshavardhan Sai Mutyala, with the projects and courses that use them.">
+<meta property="og:title" content="Expertise | Harshavardhan Sai Mutyala">
+<meta property="og:description" content="AI, machine learning and data skills of Harshavardhan Sai Mutyala, with the projects and courses that use them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harshamutyala.com/expertise.html">
+<meta property="og:image" content="https://harshamutyala.com/assets/share/index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://harshamutyala.com/expertise.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1d4a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%23dfe7fb' stroke-width='4.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="flat">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><nav aria-label="Main"><a href="index.html">Harshavardhan Sai Mutyala</a><a href="creations.html">Creations</a><a href="expertise.html" aria-current="page">Expertise</a><a href="academics.html">Academics</a><a href="connect.html">Connect</a></nav></header>
+<main id="main"><section class="title"><h1>Expertise</h1><p>Press a skill to see where I’ve used it.</p></section><section class="words"><h2>AI agents and language models</h2><div><button type="button" data-in="research">Google ADK</button><button type="button" data-in="research rag">Gemini</button><button type="button" data-in="research">Vertex AI</button><button type="button" data-in="rag">RAG</button><button type="button" data-in="rag">ChromaDB</button><button type="button" data-in="rag guardian">Function calling</button></div><h2>Machine learning</h2><div><button type="button" data-in="covid">TensorFlow</button><button type="button" data-in="covid">Keras</button><button type="button" data-in="courses">PyTorch</button><button type="button" data-in="courses">scikit-learn</button></div><h2>Data</h2><div><button type="button" data-in="research rag guardian traffic meteo covid health">Python</button><button type="button" data-in="rag meteo health">SQL</button><button type="button" data-in="meteo">PostgreSQL</button><button type="button" data-in="rag">SQLite</button><button type="button" data-in="traffic health">pandas</button></div><h2>Showing results</h2><div><button type="button" data-in="health">Tableau</button><button type="button" data-in="meteo">Streamlit</button><button type="button" data-in="traffic">matplotlib</button></div><h2>Running and testing</h2><div><button type="button" data-in="meteo">Docker</button><button type="button" data-in="guardian">Git</button><button type="button" data-in="research guardian meteo covid">pytest</button><button type="button" data-in="research">Google Cloud</button></div></section><p class="also">I also used R and AWS in my Master’s courses, and I work in Excel.</p><p class="used" aria-live="polite">Pick any skill above.</p></main><footer class="foot"><a href="mailto:harshavardhansai.mutyala@gmail.com">harshavardhansai.mutyala<wbr>@gmail.com</a><a href="https://www.linkedin.com/in/mutyala-harshavardhan-sai" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Harshavardhan-13" target="_blank" rel="noopener">GitHub</a></footer><script>
+{
+const F={"research": ["Research Learning Agent", "research-learning-agent.html"], "traffic": ["Traffic Study", "traffic-study.html"], "rag": ["Gemini RAG Chatbot", "gemini-rag-chatbot.html"], "meteo": ["MeteoFlow", "meteoflow.html"], "covid": ["X-ray Classifier", "xray-classifier.html"], "health": ["Attendance Dashboard", "attendance-dashboard.html"], "guardian": ["Repo Guardian", "repo-guardian.html"], "courses": ["my Master\u2019s courses", "academics.html#masters"]},w=document.querySelector('.words'),u=document.querySelector('.used');
+w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.classList.add('on');w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const k=b.dataset.in.split(' ').filter(Boolean);u.innerHTML=k.length===7?`<span>${b.textContent} is in every project.</span><a href="creations.html">See all projects</a>`:k.length?`<span>${b.textContent} is in</span>`+k.map(x=>`<a href="${F[x][1]}">${F[x][0]}</a>`).join(''):''});
+}
+</script>
+</body>
+</html>

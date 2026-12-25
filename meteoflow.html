@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MeteoFlow | Harshavardhan Sai Mutyala</title>
+<meta name="description" content="A pipeline that collects weather and air quality, stores it in PostgreSQL, and shows it on a dashboard.">
+<meta property="og:title" content="MeteoFlow | Harshavardhan Sai Mutyala">
+<meta property="og:description" content="A pipeline that collects weather and air quality, stores it in PostgreSQL, and shows it on a dashboard.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harshamutyala.com/meteoflow.html">
+<meta property="og:image" content="https://harshamutyala.com/assets/share/meteoflow.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://harshamutyala.com/meteoflow.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1d4a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%23dfe7fb' stroke-width='4.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="proj flat" style="--tp:#d3e9f8;--ti:#0d2f49;--th:#e07a1f">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><nav aria-label="Main"><a href="index.html">Harshavardhan Sai Mutyala</a><a href="creations.html" aria-current="page">Creations</a><a href="expertise.html">Expertise</a><a href="academics.html">Academics</a><a href="connect.html">Connect</a></nav></header>
+<main id="main"><div class="top"><section class="hero"><h1>A weather pipeline you can safely run twice.</h1><p>A pipeline that collects weather and air quality, stores it in PostgreSQL, and shows it on a dashboard.</p></section><div class="shot" data-work="meteo" data-plain="1"><svg viewBox="0 60 800 500" role="img" aria-label="Six U.S. cities feeding one PostgreSQL database"><path d="M112 330C112 480 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><path d="M240 232C240 382 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><path d="M330 134C330 284 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><path d="M492 134C492 284 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><path d="M602 232C602 382 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><path d="M698 330C698 480 400 350 400 470" fill="none" stroke="var(--s)" stroke-width="4"/><circle cx="112" cy="330" r="14" fill="var(--h)"/><text x="112" y="298" font-size="32" text-anchor="middle">San Francisco</text><circle cx="240" cy="232" r="14" fill="var(--h)"/><text x="240" y="200" font-size="32" text-anchor="middle">Las Vegas</text><circle cx="330" cy="134" r="14" fill="var(--h)"/><text x="330" y="102" font-size="32" text-anchor="middle">Chicago</text><circle cx="492" cy="134" r="14" fill="var(--h)"/><text x="492" y="102" font-size="32" text-anchor="middle">Washington</text><circle cx="602" cy="232" r="14" fill="var(--h)"/><text x="602" y="200" font-size="32" text-anchor="middle">College Park</text><circle cx="698" cy="330" r="14" fill="var(--h)"/><text x="698" y="298" font-size="32" text-anchor="middle">New York</text><rect x="180" y="456" width="440" height="96" rx="48" fill="var(--i)"/><text x="400" y="519" font-size="42" text-anchor="middle" font-weight="600" fill="var(--p)">PostgreSQL</text></svg></div></div>
+<section class="step"><h2>Collecting data once is easy.</h2><p>Collecting it every time, without gaps or copies, is the real job. Internet services fail, and scripts get run twice. The pipeline retries failed requests and checks each response before storing it.</p></section>
+<section class="step fill"><h2>Try to break it.</h2><p>Run the pipeline twice in the same hour and watch the row count.</p><div class="play" data-play="runs"></div><p class="small">A simulation of the project’s rule: one row for each city and reading time.</p></section>
+<section class="step"><h2>Nothing gets thrown away.</h2><p>Each reading becomes 24 clean fields, from temperature to ozone. The original response is stored beside them, so any number can be traced back.</p></section>
+<section class="step after"><h2>Where it runs.</h2><p>It runs on my own computer, with PostgreSQL in Docker and a Streamlit dashboard. It isn’t a hosted service.</p><p>Built with Python, PostgreSQL, Docker and Streamlit.</p><div class="links"><a href="https://github.com/Harshavardhan-13/MeteoFlow" target="_blank" rel="noopener">Read the code on GitHub</a><a href="creations.html">See all projects</a></div></section>
+<a class="next" href="xray-classifier.html" style="--np:#dde3e8;--ni:#1e3345"><span>Next project</span><strong>X-ray Classifier</strong></a></main>
+<footer class="foot"><a href="mailto:harshavardhansai.mutyala@gmail.com">harshavardhansai.mutyala<wbr>@gmail.com</a><a href="https://www.linkedin.com/in/mutyala-harshavardhan-sai" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Harshavardhan-13" target="_blank" rel="noopener">GitHub</a></footer>
+<script src="assets/works.js"></script>
+<script src="assets/widgets.js"></script>
+</body>
+</html>
